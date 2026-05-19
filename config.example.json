@@ -1,0 +1,9 @@
+{
+    "private_key": "0xYOUR_PRIVATE_KEY_HERE",
+    "wallet": "0xYOUR_WALLET_ADDRESS",
+    "rpc_urls": [
+        "https://mainnet.base.org",
+        "https://base.drpc.org",
+        "https://base-rpc.publicnode.com"
+    ]
+}

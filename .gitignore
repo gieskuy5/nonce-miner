@@ -1,0 +1,6 @@
+mine.log
+nonce_miner
+nonce_miner_v2
+__pycache__/
+*.pyc
+nft_wallet.json
